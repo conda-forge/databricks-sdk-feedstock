@@ -1,6 +1,6 @@
 {% set name = "databricks-sdk" %}
-{% set version = "0.178.0" %}
-{% set sha256 = "43ebe78a2354dc98910808d379c532f49c7e9702d9576b910920c82f4afe8736" %}
+{% set version = "0.179.0" %}
+{% set sha256 = "696a5150f6cb1e665be4c99c322d19cf7068ea18ef793bfd5cb784eb2ff4065a" %}
 
 package:
   name: {{ name|lower }}
